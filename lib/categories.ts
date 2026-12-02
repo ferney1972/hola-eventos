@@ -95,7 +95,7 @@ export const categories: Category[] = [
   {
     slug: "alquiler-barras-catering-madrid",
     h1: "Alquiler de barras y material de catering en Madrid",
-    title: "Alquiler de Barras de Bar y Material de Catering en Madrid",
+    title: "Alquiler de Barras de Bar y Catering en Madrid | Hola Eventos",
     description:
       "Alquiler de barras de bar iluminadas y mobiliario de catering para fiestas y eventos en Madrid. Soluciones profesionales a medida. ¡Consulta precios!",
     intro: [

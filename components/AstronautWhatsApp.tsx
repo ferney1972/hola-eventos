@@ -23,8 +23,8 @@ export function AstronautWhatsApp({ phone }: Props) {
 
       <div className="animate-bounce-slow">
     <img
-  src="https://misquince.es/fotos/logo-austronauta-transparente-.png"
-  alt="Agente flotando"
+  src="/astronauta.png.png"
+  alt=""
   className="h-20 w-20 drop-shadow-xl"
 />
 

@@ -6,7 +6,8 @@ import { CartProvider } from "@/context/CartContext";
 import { HeaderClient } from "./HeaderClient";
 import { AstronautWhatsApp } from "@/components/AstronautWhatsApp";
 import Link from "next/link";
-import Script from "next/script";
+import { Footer } from "@/components/Footer";
+import { CookieConsent } from "@/components/CookieConsent";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -51,7 +52,7 @@ export default function RootLayout({
               areaServed: { "@type": "City", name: "Madrid" },
               address: {
                 "@type": "PostalAddress",
-                addressLocality: "Alcorcón",
+                addressLocality: "Humanes de Madrid",
                 addressRegion: "Madrid",
                 addressCountry: "ES",
               },
@@ -59,24 +60,12 @@ export default function RootLayout({
           }}
         />
 
-        {/* Google Analytics 4 */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXX"
-          strategy="afterInteractive"
-        />
-        <Script id="ga4-init" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-8PJEWQC26B');
-          `}
-        </Script>
       </head>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
         <CartProvider>
           <HeaderClient />
           <main>{children}</main>
+          <Footer />
 
           {/* Bloque flotante: Llamada inmediata + carrito */}
           <div className="fixed bottom-80 right-4 z-50 flex flex-col items-center gap-2">
@@ -105,6 +94,9 @@ export default function RootLayout({
 
         {/* Astronauta flotando con WhatsApp */}
         <AstronautWhatsApp phone="34640658864" />
+
+        {/* Aviso de cookies + Google Analytics (solo con consentimiento) */}
+        <CookieConsent />
       </body>
     </html>
   );

@@ -235,7 +235,7 @@ export default function Hola15() {
                   ))}
                 </ul>
                 <a
-                  href={WA}
+                  href={`https://wa.me/34640651851?text=${encodeURIComponent(`¡Hola! Me interesa el ${p.name} para una fiesta de 15 años. ¿Me pasáis presupuesto?`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`mt-6 inline-flex h-11 w-full items-center justify-center rounded-full text-sm font-bold transition ${

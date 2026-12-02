@@ -44,10 +44,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...categoryPages,
     ...blogPosts,
     {
-      url: `${base}/cart`,
+      url: `${base}/aviso-legal`,
       lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.3,
+      changeFrequency: "yearly",
+      priority: 0.1,
+    },
+    {
+      url: `${base}/privacidad`,
+      lastModified: now,
+      changeFrequency: "yearly",
+      priority: 0.1,
+    },
+    {
+      url: `${base}/cookies`,
+      lastModified: now,
+      changeFrequency: "yearly",
+      priority: 0.1,
     },
   ];
 }

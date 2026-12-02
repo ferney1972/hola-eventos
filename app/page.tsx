@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { Opiniones } from "@/components/Opiniones";
 import { VideoThumbnail } from "@/components/video-thumbnail";
 import { MessageSquare } from "lucide-react";
 import { products, type Product } from "@/lib/products";
@@ -802,6 +803,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* OPINIONES (solo aparece si hay reseñas reales en lib/empresa.ts) */}
+      <Opiniones />
+
       {/* AGENTES ESPECIALIZADOS */}
       <section className="bg-black py-16">
         <div className="container mx-auto px-4">
@@ -844,14 +848,14 @@ export default function Home() {
                   className="h-full w-full object-cover"
                 />
               </div>
-              <p className="text-sm font-semibold uppercase tracking-wide text_white">
+              <p className="text-sm font-semibold uppercase tracking-wide text-white">
                 Sonido y vídeo
               </p>
               <p className="mt-1 px-4 text-xs text-gray-200">
                 Técnico en sonido, iluminación y proyección.
               </p>
               <a
-                href="https://wa.me/34640658864?text=Hola,%20me%20gustaría%20hablar%20sobre%20sonido%20y%20vídeo%20para%20mi%20evento."
+                href="https://wa.me/34676540243?text=Hola,%20me%20gustaría%20hablar%20sobre%20sonido%20y%20vídeo%20para%20mi%20evento."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-3 inline-flex items-center justify-center rounded-full border border-green-500 px-4 py-1.5 text-xs font-medium text-green-400 hover:bg-green-500 hover:text-white"
