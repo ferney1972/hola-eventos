@@ -250,7 +250,7 @@ export const products: Product[] = [
     id: "Sonido",
     name: "Equipo de sonido",
     image: {
-      src: "/productos/prod-sonido.png",
+      src: "/productos/prod-sonido.webp",
     },
     description:
       "Equipo de sonido para eventos: altavoces y microfonía para que la música y los discursos se escuchen perfectos en tu celebración. Montaje y ajuste incluidos.",
@@ -279,7 +279,7 @@ export const products: Product[] = [
     id: "Perchero-burrito",
     name: "Perchero burrito",
     image: {
-      src: "/productos/prod-perchero.png",
+      src: "/productos/prod-perchero.webp",
     },
     description:
       "Soportes portátiles para colgar ropa, con barra ajustable en altura y ruedas de desplazamiento, más 50 perchas y 50 comprobantes de servicio de guardarropa.",
@@ -512,7 +512,7 @@ export const products: Product[] = [
   {
     id: "carpa-dos-aguas-transparente",
     name: "Carpa a Dos Aguas Transparente",
-    image: { src: "/productos/prod-carpa-dosaguas.png" },
+    image: { src: "/productos/prod-carpa-dosaguas.webp" },
     description:
       "Carpa pabellón de estructura de aluminio y cubierta a dos aguas con techo y laterales transparentes. Da sensación de amplitud y conexión con el exterior, con lona de PVC ignífuga homologada. Se modula en tramos de 5 m para el largo que necesites, en anchos de 5 y 10 m.",
     // sin price / minPrice / maxPrice
@@ -520,7 +520,7 @@ export const products: Product[] = [
   {
     id: "funda-silla",
     name: "Funda de Silla",
-    image: { src: "/productos/prod-funda-silla.png" },
+    image: { src: "/productos/prod-funda-silla.webp" },
     description:
       "Funda de tela blanca que transforma una silla plegable o de banquete en una silla vestida de gala. Lavable y reutilizable, es la forma más económica de dar un salto de categoría al montaje. Universal para silla plegable o de banquete, disponible con lazo a juego.",
     // sin price / minPrice / maxPrice
@@ -576,7 +576,7 @@ export const products: Product[] = [
   {
     id: "carpa-estructural-10x20",
     name: "Carpa estructural (pabellón)",
-    image: { src: "/productos/prod-carpa-estructural.jpg" },
+    image: { src: "/productos/prod-carpa-estructural.webp" },
     description:
       "Carpa estructural tipo pabellón, de aluminio y lona blanca, con laterales y cortinas. Perfecta para grandes eventos, bodas, ferias y actos de empresa. Estructura homologada y modulable en tramos: se adapta a la superficie que necesites (en la foto, un montaje de 10 × 20 m).",
     // sin price / minPrice / maxPrice
