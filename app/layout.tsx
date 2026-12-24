@@ -93,7 +93,7 @@ export default function RootLayout({
         </CartProvider>
 
         {/* Astronauta flotando con WhatsApp */}
-        <AstronautWhatsApp phone="34640658864" />
+        <AstronautWhatsApp phone="34640651851" />
 
         {/* Aviso de cookies + Google Analytics (solo con consentimiento) */}
         <CookieConsent />
