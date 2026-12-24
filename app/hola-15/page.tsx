@@ -16,7 +16,7 @@ const material: { img: string; title: string; desc: string }[] = [
   { img: "/productos/hola15-vajilla.jpg", title: "Vajilla y centros de mesa", desc: "Bajoplatos, cristalería, cubertería y centros florales." },
   { img: "/productos/hola15-escenario.jpg", title: "Escenario y decoración", desc: "Photocall, letras gigantes, globos y ambientación." },
   { img: "/productos/prod-silla-blanca-acolchada.jpg", title: "Sillas", desc: "Cómodas y elegantes para todos tus invitados." },
-  { img: "/productos/prod-funda-silla.png", title: "Fundas y lazos", desc: "Visten las sillas al color de tu fiesta." },
+  { img: "/productos/prod-funda-silla.webp", title: "Fundas y lazos", desc: "Visten las sillas al color de tu fiesta." },
   { img: "/productos/prod-carpa-beduina.jpg", title: "Carpas", desc: "Cubre tu evento llueva o haga sol." },
   { img: "/productos/prod-mesa-alta-cocktail.jpg", title: "Mesas de cóctel", desc: "Zona de recibimiento y aperitivo con estilo." },
 ];

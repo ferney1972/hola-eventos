@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Opiniones } from "@/components/Opiniones";
 import { VideoThumbnail } from "@/components/video-thumbnail";
+import { AutoplayVideo } from "@/components/autoplay-video";
 import { MessageSquare } from "lucide-react";
 import { products, type Product } from "@/lib/products";
 import { categories } from "@/lib/categories";
@@ -959,27 +960,22 @@ export default function Home() {
 
           <div className="mb-8 overflow-hidden rounded-lg border border-gray-800 shadow-lg">
             <div className="relative w-full" style={{ paddingTop: "56.25%" }}>
-              <video
+              <AutoplayVideo
                 src="/videos/Decoracion%20para%20empresas%20madrid.mp4"
-                controls
-                autoPlay
-                muted
-                loop
+                poster="/videos/poster-decoracion.webp"
                 className="absolute inset-0 h-full w-full object-cover"
-              >
-                Tu navegador no soporta la etiqueta de vídeo.
-              </video>
+              />
             </div>
           </div>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
             {[
-              "/videos/Decoracion%20para%20empresas%20madrid.mp4",
-              "/videos/Mis%20quince%20centro%20.mp4",
-              "/videos/PRODUCCION%20.mp4",
-            ].map((videoSrc, index) => (
+              { src: "/videos/Decoracion%20para%20empresas%20madrid.mp4", poster: "/videos/poster-decoracion.webp" },
+              { src: "/videos/Mis%20quince%20centro%20.mp4", poster: "/videos/poster-quince.webp" },
+              { src: "/videos/PRODUCCION%20.mp4", poster: "/videos/poster-produccion.webp" },
+            ].map((video, index) => (
               <div key={index} className="mx-auto" style={{ maxWidth: 220 }}>
-                <VideoThumbnail src={videoSrc} />
+                <VideoThumbnail src={video.src} poster={video.poster} />
               </div>
             ))}
           </div>
